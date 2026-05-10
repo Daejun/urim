@@ -1,0 +1,5 @@
+PyYAML>=6.0
+SQLAlchemy>=2.0
+# DB driver - 사용 환경에 맞춰 하나만 설치
+psycopg2-binary>=2.9   # PostgreSQL
+PyMySQL>=1.1           # MySQL

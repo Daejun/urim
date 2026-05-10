@@ -1,0 +1,11 @@
+# 전자금융업자 경영지도기준 - 금감원 고시 최소기준
+# 단위: % (백분율)
+thresholds:
+  capital_adequacy_ratio: 8.0          # 자기자본비율 (자기자본 / 총자산)
+  liquidity_ratio: 100.0               # 유동성비율 (유동자산 / 유동부채)
+  capital_to_outstanding_ratio: 50.0   # 미상환잔액 대비 자기자본비율
+  roa: 0.0                             # 총자산수익률 (당기순이익 / 총자산)
+
+# 즉시정리 트리거 - 자기자본비율이 이 값 미만이면 다른 지표와 무관하게 CRITICAL
+critical:
+  capital_adequacy_ratio: 4.0
